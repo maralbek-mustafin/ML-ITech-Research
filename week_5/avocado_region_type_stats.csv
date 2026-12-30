@@ -1,0 +1,7 @@
+region_type,type,rows,price_mean,price_median,volume_mean
+жалпы АҚШ,conventional,169,1.09,1.04,33735038.97
+жалпы АҚШ,organic,169,1.55,1.53,967565.65
+ірі аймақ,conventional,1352,1.13,1.1,4216879.87
+ірі аймақ,organic,1352,1.61,1.6,120945.71
+қала,conventional,7605,1.16,1.14,484520.41
+қала,organic,7602,1.66,1.63,14357.34
